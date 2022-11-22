@@ -1,4 +1,5 @@
-`name: kloudlite-docker-builds
+```
+name: kloudlite-docker-builds
 
 on:
   push:
@@ -25,4 +26,5 @@ jobs:
           push: true
           tags: 
            - ${{ secrets.DOCKER_REGISTRY }}/${{ github.head_ref || github.ref_name }}/mono:latest`
-           - ${{ secrets.DOCKER_REGISTRY }}/${{ github.head_ref || github.ref_name }}/mono:${{ github.sha }}`
+           - ${{ secrets.DOCKER_REGISTRY }}/${{ github.head_ref || github.ref_name }}/mono:${{ github.sha }}
+```
